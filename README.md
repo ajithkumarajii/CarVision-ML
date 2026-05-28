@@ -34,6 +34,14 @@ streamlit run app.py
 
 The application will open in your default browser at `http://localhost:8501`
 
+## Demo
+
+### Input Form
+![Input Form](images/demo1.png)
+
+### Prediction Result
+![Prediction Result](images/demo2.png)
+
 ## How to Use
 
 1. **Enter Car Details** - Fill in the following information:
